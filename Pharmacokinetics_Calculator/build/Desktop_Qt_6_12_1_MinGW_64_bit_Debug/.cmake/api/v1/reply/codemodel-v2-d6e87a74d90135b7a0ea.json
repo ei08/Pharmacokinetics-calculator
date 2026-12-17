@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Pharmacokinetics_Calculator",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Pharmacokinetics_Calculator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Pharmacokinetics_Calculator-Debug-1d92d69b7ca859bfb6db.json",
+					"name" : "Pharmacokinetics_Calculator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Pharmacokinetics_Calculator_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Pharmacokinetics_Calculator_autogen-Debug-f7d6a1f21c7c306fe01e.json",
+					"name" : "Pharmacokinetics_Calculator_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Pharmacokinetics_Calculator_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Pharmacokinetics_Calculator_autogen_timestamp_deps-Debug-302894319bcd98037e43.json",
+					"name" : "Pharmacokinetics_Calculator_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/ahsie/Downloads/CS101 Final Project/Pharmacokinetics_Calculator/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/ahsie/Downloads/CS101 Final Project/Pharmacokinetics_Calculator"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

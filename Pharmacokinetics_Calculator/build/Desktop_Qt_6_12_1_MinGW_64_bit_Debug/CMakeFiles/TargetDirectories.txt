@@ -1,0 +1,5 @@
+C:/Users/ahsie/Downloads/CS101 Final Project/Pharmacokinetics_Calculator/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/Pharmacokinetics_Calculator.dir
+C:/Users/ahsie/Downloads/CS101 Final Project/Pharmacokinetics_Calculator/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/ahsie/Downloads/CS101 Final Project/Pharmacokinetics_Calculator/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/ahsie/Downloads/CS101 Final Project/Pharmacokinetics_Calculator/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/Pharmacokinetics_Calculator_autogen_timestamp_deps.dir
+C:/Users/ahsie/Downloads/CS101 Final Project/Pharmacokinetics_Calculator/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/Pharmacokinetics_Calculator_autogen.dir

@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\Pharmacokinetics_Calculator.dir/objects.a
+C:\Qt\Tools\mingw1510_64\bin\ar.exe qc CMakeFiles\Pharmacokinetics_Calculator.dir/objects.a @CMakeFiles\Pharmacokinetics_Calculator.dir\objects1.rsp
+C:\Qt\Tools\mingw1510_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\Pharmacokinetics_Calculator.dir/objects.a -Wl,--no-whole-archive -o Pharmacokinetics_Calculator.exe -Wl,--out-implib,libPharmacokinetics_Calculator.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Pharmacokinetics_Calculator.dir\linkLibs.rsp

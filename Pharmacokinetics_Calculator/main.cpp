@@ -11,7 +11,7 @@ int main(int argc, char *argv[])
     QDir::setCurrent(QCoreApplication::applicationDirPath());
 
     MainWindow w;
-    w.resize(1250, 780);
+    w.resize(1280, 720);
     w.show();
     return a.exec();
 }
